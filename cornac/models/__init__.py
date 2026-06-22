@@ -45,6 +45,7 @@ from .dmrl import DMRL
 from .dnntsp import DNNTSP
 from .ease import EASE
 from .efm import EFM
+from .elsa import ELSA
 from .fm import FM
 from .fpmc import FPMC
 from .gcmc import GCMC
